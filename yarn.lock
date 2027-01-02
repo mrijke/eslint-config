@@ -852,10 +852,10 @@ eslint-plugin-import-x@4.18.1:
     stable-hash-x "^0.2.0"
     unrs-resolver "^1.9.2"
 
-eslint-plugin-jest-dom@5.11.0:
-  version "5.11.0"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-jest-dom/-/eslint-plugin-jest-dom-5.11.0.tgz#c3509c80a6106f42a9100b7f313ca3f166968e39"
-  integrity sha512-w6ejV2uyb9vLpII6ga8J62IKjHIbU68V4cBWkqNylTXxAPn5uAJ71OlLJhZ9kJF2UJZtAQSxcgH/SR0HjxnHtg==
+eslint-plugin-jest-dom@5.12.10:
+  version "5.12.10"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-jest-dom/-/eslint-plugin-jest-dom-5.12.10.tgz#43283806ea484aa254c970c1fb2f089226ed23ca"
+  integrity sha512-KatnDu22/e+CtmfauPH2nhBp4+1XoQTns4bp3+ngxftogpY1J4Mlu1wqQj+9Ro//tnT5Lwc6ajl//MeiYzXbcA==
   dependencies:
     requireindex "^1.2.0"
 
